@@ -151,3 +151,7 @@ temp/
 # Third-party documents - keep local only
 # =====================================================================
 AI Evals For Engineers & PMs — Syllabus.pdf
+
+# X post drafts (local only)
+security/x-posts/
+.claude/skills/x-post/
